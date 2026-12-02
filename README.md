@@ -15,7 +15,7 @@ Based on [Pterodactyl Panel](https://github.com/pterodactyl/panel) (MIT License)
 
 ### With GitHub Actions
 1. Open the **Actions** tab, choose **Build Nebula**, then click **Run workflow**.
-2. When it finishes, download the `nebula-builds` artifact (the `public/builds` folder).
+2. When it finishes, download the `nebula-assets` artifact (the `public/assets` folder).
 
 ### Locally (Node.js 22 or newer)
 ```
@@ -26,7 +26,7 @@ yarn build:production
 ## Install on your panel
 
 1. Copy the contents of this repository over your panel files.
-2. Copy the generated `public/builds` folder into your panel's `public/` folder.
+2. Copy the generated `public/assets` folder into your panel's `public/` folder.
 3. Run:
 ```
 php artisan view:clear

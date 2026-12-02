@@ -26,11 +26,14 @@ jobs:
       - name: Install dependencies
         run: yarn install --frozen-lockfile
 
+      - name: Prepare output folder
+        run: mkdir -p public/assets
+
       - name: Build
         run: yarn build:production
 
       - name: Upload build
         uses: actions/upload-artifact@v4
         with:
-          name: nebula-builds
-          path: public/builds
+          name: nebula-assets
+          path: public/assets
